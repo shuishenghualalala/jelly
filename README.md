@@ -72,10 +72,10 @@
 
 ## 安装与构建
 
-支持 **Windows 10（2004+）/ Windows 11 x64**：
+支持 **Windows 10（2004+）/ Windows 11 x64**，前往 [Releases](https://github.com/shuishenghualalala/jelly/releases/latest) 或直接下载安装包：
 
-- **零依赖便携版（推荐，`*-standalone.zip`）**：内置运行时，解压后直接双击 `Jelly.exe` 运行，或双击 `安装.cmd` 注册快捷方式与开机自启。
-- **轻量版（`*-lite.zip`）**：仅约 6 MB，需系统已安装 [.NET 8+ Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)（运行 `安装.cmd` 时会自动检测并提示）。
+- **零依赖便携版（推荐）**：[Jelly-v0.2.0-win-x64-standalone.zip](https://github.com/shuishenghualalala/jelly/releases/download/v0.2.0/Jelly-v0.2.0-win-x64-standalone.zip)（约 69 MB）—— 内置运行时，解压后直接双击 `Jelly.exe` 运行，或双击 `安装.cmd` 注册快捷方式与开机自启。
+- **轻量版**：[Jelly-v0.2.0-win-x64-lite.zip](https://github.com/shuishenghualalala/jelly/releases/download/v0.2.0/Jelly-v0.2.0-win-x64-lite.zip)（约 6.3 MB）—— 需系统已安装 [.NET 8+ Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)（运行 `安装.cmd` 时会自动检测并提示）。
 - **卸载**：双击 `卸载.cmd` 即可清理快捷方式、自启项与资源管理器标签注册（自动还原文件夹图标）。
 
 **从源码打包发行包：**

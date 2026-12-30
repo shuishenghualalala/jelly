@@ -72,10 +72,10 @@ Double-click the floating ball or press `Alt+A` to capture cleanly (Jelly automa
 
 ## Install & Build
 
-Supports **Windows 10 (2004+) / Windows 11 x64**:
+Supports **Windows 10 (2004+) / Windows 11 x64** — download from [Releases](https://github.com/shuishenghualalala/jelly/releases/latest) or directly below:
 
-- **Standalone Portable (`*-standalone.zip`, recommended)**: Zero dependencies — unzip and double-click `Jelly.exe`, or run `安装.cmd` to set up shortcuts and autostart.
-- **Lite (`*-lite.zip`)**: ~6 MB download; requires [.NET 8+ Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) (`安装.cmd` detects it automatically).
+- **Standalone Portable (recommended)**: [Jelly-v0.2.0-win-x64-standalone.zip](https://github.com/shuishenghualalala/jelly/releases/download/v0.2.0/Jelly-v0.2.0-win-x64-standalone.zip) (~69 MB) — Zero dependencies; unzip and double-click `Jelly.exe`, or run `安装.cmd` to set up shortcuts and autostart.
+- **Lite**: [Jelly-v0.2.0-win-x64-lite.zip](https://github.com/shuishenghualalala/jelly/releases/download/v0.2.0/Jelly-v0.2.0-win-x64-lite.zip) (~6.3 MB) — Requires [.NET 8+ Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) (`安装.cmd` detects it automatically).
 - **Uninstall**: Run `卸载.cmd` to cleanly remove shortcuts, autostart, and Explorer tag registrations (folder icons are automatically restored).
 
 **Build release packages from source:**
