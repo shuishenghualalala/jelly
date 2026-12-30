@@ -1,0 +1,75 @@
+<Window x:Class="Jelly.Views.TagPopupWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="管理标签" Width="264" SizeToContent="Height" MaxHeight="440"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Topmost="True" ShowInTaskbar="False"
+        Icon="pack://application:,,,/Assets/jelly.ico"
+        FontFamily="Microsoft YaHei UI"
+        KeyDown="OnKeyDown">
+  <Border CornerRadius="14" Background="#F4212126"
+          BorderBrush="#2EFFFFFF" BorderThickness="1" Padding="13">
+    <Grid>
+      <Grid.RowDefinitions>
+        <RowDefinition Height="Auto" />
+        <RowDefinition Height="*" />
+        <RowDefinition Height="Auto" />
+        <RowDefinition Height="Auto" />
+      </Grid.RowDefinitions>
+
+      <!-- Header -->
+      <Grid Margin="2,0,2,10">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="*" />
+          <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <Image x:Name="ItemIcon" Width="18" Height="18" Margin="0,0,8,0" VerticalAlignment="Center" />
+        <TextBlock x:Name="HeaderTitle" Grid.Column="1" Foreground="White" FontSize="13" FontWeight="SemiBold"
+                   TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+        <Button Grid.Column="2" Content="✕" FontSize="11" Foreground="#88FFFFFF"
+                Background="Transparent" BorderThickness="0" Cursor="Hand" Padding="4,2"
+                Click="OnCloseClick" />
+      </Grid>
+
+      <!-- Tag list -->
+      <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" MaxHeight="260">
+        <StackPanel x:Name="TagListPanel" />
+      </ScrollViewer>
+
+      <!-- Quick add tag -->
+      <Border Grid.Row="2" Background="#14FFFFFF" CornerRadius="8" Margin="0,10,0,0" Padding="8,4">
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+          </Grid.ColumnDefinitions>
+          <Ellipse x:Name="NewTagDot" Width="11" Height="11" Margin="2,0,8,0"
+                   Cursor="Hand" ToolTip="点击切换颜色"
+                   MouseLeftButtonDown="OnCycleNewTagColor" />
+          <TextBox x:Name="NewTagBox" Grid.Column="1"
+                   Background="Transparent" Foreground="White" CaretBrush="White"
+                   BorderThickness="0" FontSize="12" VerticalContentAlignment="Center"
+                   KeyDown="OnNewTagKeyDown" TextChanged="OnNewTagTextChanged" />
+          <TextBlock x:Name="NewTagHint" Grid.Column="1" Text="新建并添加标签…"
+                     Foreground="#66FFFFFF" FontSize="12" IsHitTestVisible="False"
+                     VerticalAlignment="Center" />
+          <Button Grid.Column="2" Content="+" FontSize="14" FontWeight="Bold"
+                  Foreground="#0A84FF" Background="Transparent" BorderThickness="0"
+                  Padding="6,0,2,0" Cursor="Hand" Click="OnAddNewTagClick" />
+        </Grid>
+      </Border>
+
+      <!-- Footer -->
+      <Grid Grid.Row="3" Margin="2,10,2,0">
+        <Button Content="清除标签" FontSize="11" Foreground="#AAFFFFFF"
+                Background="Transparent" BorderThickness="0" Cursor="Hand"
+                HorizontalAlignment="Left" Padding="2,3" Click="OnClearClick" />
+        <Button Content="打开标签管理" FontSize="11" Foreground="#0A84FF"
+                Background="Transparent" BorderThickness="0" Cursor="Hand"
+                HorizontalAlignment="Right" Padding="2,3" Click="OnOpenManagerClick" />
+      </Grid>
+    </Grid>
+  </Border>
+</Window>

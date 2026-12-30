@@ -1,0 +1,11 @@
+<Window x:Class="Jelly.Views.BubbleWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        SizeToContent="WidthAndHeight"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Topmost="True" ShowInTaskbar="False" Opacity="0">
+  <Border CornerRadius="10" Background="#F21E1E1E"
+          BorderBrush="#33FFFFFF" BorderThickness="1" Padding="12,7">
+    <TextBlock x:Name="Msg" Foreground="White" FontSize="12" />
+  </Border>
+</Window>

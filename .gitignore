@@ -1,0 +1,8 @@
+bin/
+obj/
+tmp/
+release/
+dist/Jelly.exe
+*.user
+.vs/
+node_modules/
