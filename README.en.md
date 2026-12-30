@@ -88,6 +88,7 @@ Supports **Windows 10 (2004+) / Windows 11 x64**:
 
 ## TODO
 
+- [ ] **Screenshot OCR**: Extract text directly from captured regions and copy it to the clipboard (powered by Windows built-in `Windows.Media.Ocr`, zero third-party dependencies).
 - [ ] **Browser Extension — Jelly Markdown Copy (`extension/`, not yet released)**: Copy web selections (such as AI chat responses) as clean Markdown with LaTeX formulas, GFM tables, fenced code blocks, and embedded images. The `extension/` directory currently holds an early experimental prototype only.
 
 ---

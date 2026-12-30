@@ -89,6 +89,7 @@
 
 ## TODO
 
+- [ ] **截图文字识别（OCR）**：框选截图后一键提取图片中的文字并复制到剪贴板（基于 Windows 原生 `Windows.Media.Ocr`，零第三方依赖）。
 - [ ] **浏览器插件：Jelly Markdown Copy（`extension/`，尚未上线）**：选中网页内容（如 AI 对话回复）一键提取为原始 Markdown（保留 LaTeX 公式、GFM 表格、代码块与图片），当前目录仅保留早期实验原型，暂未正式上线。
 
 ---
